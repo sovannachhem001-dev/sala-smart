@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="km" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[School name] - Private Primary School (Grades 1-6) in Cambodia">
+  <title>Sala Smart - Private Primary School</title>
+  <link rel="icon" type="image/png" href="assets/logo-school.png">
+  <link rel="apple-touch-icon" href="assets/logo-school.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a href="#hero" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- Ambient Glow Elements for 3D/4D visual feel -->
+  <div class="glow-orb glow-orb-1" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-2" aria-hidden="true"></div>
+
+  <!-- 1. Header / Navbar -->
+  <header class="header" id="header" role="banner">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="Sala Smart - Home">
+        <img class="logo-icon" src="assets/logo-school.png" alt="" width="44" height="44">
+        <span class="logo-text" data-i18n="schoolName">Sala Smart</span>
+      </a>
+
+      <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link is-active" data-section="hero"><span data-i18n="navHome">Home</span></a>
+          </li>
+          <li><a href="#about" class="nav-link" data-section="about"><span data-i18n="navAbout">About</span></a></li>
+          <li><a href="#grades" class="nav-link" data-section="grades"><span data-i18n="navGrades">Grades</span></a>
+          </li>
+          <li><a href="#subjects" class="nav-link" data-section="subjects"><span
+                data-i18n="navSubjects">Subjects</span></a></li>
+          <li><a href="#why" class="nav-link" data-section="why"><span data-i18n="navWhy">Why Us</span></a></li>
+          <li><a href="#admission" class="nav-link" data-section="admission"><span
+                data-i18n="navAdmission">Admission</span></a></li>
+          <li><a href="#news" class="nav-link" data-section="news"><span data-i18n="navNews">News</span></a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact"><span data-i18n="navContact">Contact</span></a>
+          </li>
+          <li class="nav-cta-mobile"><a href="https://salasmart.duckdns.org/" class="btn btn-primary btn-full"
+              target="_blank" rel="noopener noreferrer" data-i18n="parentLogin">Parent Login</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-lang" id="langBtn" aria-label="Switch language" type="button">
+          <span class="lang-current" id="langCurrent">ខ្មែរ</span>
+          <svg class="lang-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              fill="none" />
+          </svg>
+        </button>
+        <a href="https://salasmart.duckdns.org/" class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+          data-i18n="parentLogin">Parent Login</a>
+        <button class="btn btn-menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"
+          type="button">
+          <i class="bx bx-menu menu-icon menu-open" aria-hidden="true"></i>
+          <i class="bx bx-x menu-icon menu-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+
+    <!-- 2. Hero Section -->
+    <section class="section hero-section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge reveal-item" data-i18n="heroBadge">
+            <svg class="hero-badge-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+              <path d="M12 3 2 8l10 5 8-4.1V15h1V8L12 3Z" fill="currentColor"/>
+              <path d="M5 10.5V15c0 1.7 3.1 3.5 7 3.5s7-1.8 7-3.5v-4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Welcome to [School name]</span>
+          <h1 class="hero-title reveal-item" id="hero-title" data-i18n="heroTitle">Quality Education for Every <span class="hero-title-accent">Child</span>
+          </h1>
+          <p class="hero-text reveal-item" data-i18n="heroText">We provide a nurturing environment where children from
+            Grade 1 to 6 grow academically, socially, and emotionally. Our dedicated teachers guide each student on
+            their unique learning journey.</p>
+          <div class="hero-buttons reveal-item">
+            <a href="#admission" class="btn btn-primary btn-lg" data-i18n="heroApply">Apply Now</a>
+            <a href="#contact" class="btn btn-outline btn-lg" data-i18n="heroContact">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-illustration-wrapper reveal-item">
+          <div class="illustration-card 3d-card hero-slideshow" id="hero-slideshow">
+            <img class="school-illustration hero-school-photo hero-slide is-active"
+              src="assets/hero-school.png"
+              alt="Primary school students standing in front of their school">
+            <img class="school-illustration hero-school-photo hero-slide"
+              src="assets/hero-school.png"
+              alt="Primary school students walking into their school">
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-down" aria-hidden="true">
+        <a href="#about" aria-label="Scroll to About section">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M19 12l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. About Section (Redesigned with high visual hierarchy) -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="aboutBadge">About Us</span>
+          <h2 class="section-title" id="about-title" data-i18n="aboutTitle">Our Story</h2>
+        </header>
+
+        <div class="about-hero-grid">
+          <div class="about-intro-text card-3d reveal-item">
+            <h3 data-i18n="aboutIntroTitle">Introduction</h3>
+            <p data-i18n="aboutIntroText">Sala Smart is a private primary school serving Grades 1–6 in Cambodia.
+              Founded in 2026, we are committed to providing quality education in a warm, supportive environment where
+              every child feels valued and inspired to learn.</p>
+            <p data-i18n="aboutIntroText2">Our curriculum follows the Cambodian Ministry of Education standards while
+              incorporating modern teaching methods that encourage curiosity, critical thinking, and a love for
+              learning.</p>
+          </div>
+
+          <div class="about-quick-stats reveal-item">
+            <div class="stat-box card-3d">
+              <span class="stat-number" data-i18n="statGrades">Grades 1–6</span>
+              <span class="stat-label" data-i18n="statGradesLabel">Primary Education</span>
+            </div>
+            <div class="stat-box card-3d">
+              <span class="stat-number" data-i18n="statFounded">2026</span>
+              <span class="stat-label" data-i18n="statFoundedLabel">Founded</span>
+            </div>
+            <div class="stat-box card-3d">
+              <span class="stat-number" data-i18n="statLocation">Cambodia</span>
+              <span class="stat-label" data-i18n="statLocationLabel">Location</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards-grid">
+          <article class="card about-card card-3d reveal-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3 data-i18n="aboutMissionTitle">Mission</h3>
+            <p data-i18n="aboutMissionText">To nurture confident, compassionate, and capable learners who are prepared
+              for secondary education and life beyond the classroom.</p>
+          </article>
+
+          <article class="card about-card card-3d reveal-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                <line x1="12" y1="22.08" x2="12" y2="12" />
+              </svg>
+            </div>
+            <h3 data-i18n="aboutVisionTitle">Vision</h3>
+            <p data-i18n="aboutVisionText">To be a leading primary school in Cambodia recognized for academic
+              excellence, character development, and innovation in education.</p>
+          </article>
+
+          <article class="card about-card card-3d reveal-item">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3 data-i18n="aboutValuesTitle">Values</h3>
+            <ul class="values-list">
+              <li><strong data-i18n="valueRespect">Respect</strong> – <span data-i18n="valueRespectDesc">We treat
+                  everyone with kindness and dignity</span></li>
+              <li><strong data-i18n="valueIntegrity">Integrity</strong> – <span data-i18n="valueIntegrityDesc">We are
+                  honest and do the right thing</span></li>
+              <li><strong data-i18n="valueExcellence">Excellence</strong> – <span data-i18n="valueExcellenceDesc">We
+                  always try our best</span></li>
+              <li><strong data-i18n="valueCuriosity">Curiosity</strong> – <span data-i18n="valueCuriosityDesc">We love
+                  to ask questions and explore</span></li>
+              <li><strong data-i18n="valueCollaboration">Collaboration</strong> – <span
+                  data-i18n="valueCollaborationDesc">We work together and help each other</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Grades 1–6 Section -->
+    <section class="section grades-section" id="grades" aria-labelledby="grades-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="gradesBadge">Grades 1–6</span>
+          <h2 class="section-title" id="grades-title" data-i18n="gradesTitle">Our Grade Levels</h2>
+          <p class="section-subtitle" data-i18n="gradesSubtitle">Click each grade to see sample curriculum details
+            (content shown is an example)</p>
+        </header>
+
+        <div class="grades-tabs role-tablist reveal-item" role="tablist" aria-label="Grade levels">
+          <button class="grade-tab is-active" role="tab" aria-selected="true" aria-controls="grade1-panel"
+            id="grade1-tab" data-grade="1" type="button"><span data-i18n="grade1">Grade 1</span></button>
+          <button class="grade-tab" role="tab" aria-selected="false" aria-controls="grade2-panel" id="grade2-tab"
+            data-grade="2" type="button"><span data-i18n="grade2">Grade 2</span></button>
+          <button class="grade-tab" role="tab" aria-selected="false" aria-controls="grade3-panel" id="grade3-tab"
+            data-grade="3" type="button"><span data-i18n="grade3">Grade 3</span></button>
+          <button class="grade-tab" role="tab" aria-selected="false" aria-controls="grade4-panel" id="grade4-tab"
+            data-grade="4" type="button"><span data-i18n="grade4">Grade 4</span></button>
+          <button class="grade-tab" role="tab" aria-selected="false" aria-controls="grade5-panel" id="grade5-tab"
+            data-grade="5" type="button"><span data-i18n="grade5">Grade 5</span></button>
+          <button class="grade-tab" role="tab" aria-selected="false" aria-controls="grade6-panel" id="grade6-tab"
+            data-grade="6" type="button"><span data-i18n="grade6">Grade 6</span></button>
+        </div>
+
+        <div class="grade-panels reveal-item">
+          <!-- Grade 1 -->
+          <div class="grade-panel card-3d" role="tabpanel" id="grade1-panel" aria-labelledby="grade1-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade1Age">6–7 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade1Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade1GoalsList">
+              <li>Read and write Khmer consonants, vowels, and basic words</li>
+              <li>Count to 100, add and subtract within 20</li>
+              <li>Observe and describe the natural world (plants, animals, weather)</li>
+              <li>Learn about self, family, and school community</li>
+              <li>Build English vocabulary: greetings, colors, numbers, animals</li>
+              <li>Develop fine motor skills through drawing, cutting, and crafts</li>
+            </ul>
+          </div>
+
+          <!-- Grade 2 -->
+          <div class="grade-panel card-3d hidden" role="tabpanel" id="grade2-panel" aria-labelledby="grade2-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade2Age">7–8 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade2Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Computer, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade2GoalsList">
+              <li>Read fluently and write short paragraphs in Khmer</li>
+              <li>Add and subtract within 100, introduce multiplication</li>
+              <li>Explore materials, living things, and simple experiments</li>
+              <li>Understand local community, maps, and traditions</li>
+              <li>Form simple English sentences and questions</li>
+              <li>Basic computer skills: mouse, keyboard, educational software</li>
+            </ul>
+          </div>
+
+          <!-- Grade 3 -->
+          <div class="grade-panel card-3d hidden" role="tabpanel" id="grade3-panel" aria-labelledby="grade3-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade3Age">8–9 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade3Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Computer, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade3GoalsList">
+              <li>Read chapter books, write stories and reports in Khmer</li>
+              <li>Multiply and divide, understand fractions basics</li>
+              <li>Study ecosystems, forces, and the solar system</li>
+              <li>Learn Cambodia's geography, history, and culture</li>
+              <li>Read short English texts, write sentences with correct grammar</li>
+              <li>Create digital presentations and use educational apps</li>
+            </ul>
+          </div>
+
+          <!-- Grade 4 -->
+          <div class="grade-panel card-3d hidden" role="tabpanel" id="grade4-panel" aria-labelledby="grade4-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade4Age">9–10 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade4Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Computer, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade4GoalsList">
+              <li>Analyze texts, write structured essays in Khmer</li>
+              <li>Multi-digit multiplication, division, decimals, geometry</li>
+              <li>Investigate energy, matter, and human body systems</li>
+              <li>Study world geography and ancient civilizations</li>
+              <li>Write paragraphs in English, practice conversation</li>
+              <li>Introduction to coding concepts with block-based programming</li>
+            </ul>
+          </div>
+
+          <!-- Grade 5 -->
+          <div class="grade-panel card-3d hidden" role="tabpanel" id="grade5-panel" aria-labelledby="grade5-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade5Age">10–11 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade5Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Computer, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade5GoalsList">
+              <li>Critical reading, persuasive and creative writing in Khmer</li>
+              <li>Fractions, decimals, percentages, pre-algebra concepts</li>
+              <li>Scientific method: hypotheses, experiments, data analysis</li>
+              <li>Modern Cambodian history and global citizenship</li>
+              <li>English presentations, debates, and essay writing</li>
+              <li>Digital citizenship, research skills, multimedia projects</li>
+            </ul>
+          </div>
+
+          <!-- Grade 6 -->
+          <div class="grade-panel card-3d hidden" role="tabpanel" id="grade6-panel" aria-labelledby="grade6-tab">
+            <div class="grade-info-grid">
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeAge">Age</span>
+                <span class="grade-value" data-i18n="grade6Age">11–12 years</span>
+              </div>
+              <div class="grade-detail-box">
+                <span class="grade-label" data-i18n="gradeSubjects">Main Subjects</span>
+                <span class="grade-value" data-i18n="grade6Subjects">Khmer, Mathematics, Science, Social Studies,
+                  English, Computer, Arts, Sports</span>
+              </div>
+            </div>
+            <h3 class="goals-heading" data-i18n="gradeGoalsTitle">Learning Goals (Example)</h3>
+            <ul class="goals-list" data-i18n="grade6GoalsList">
+              <li>Advanced literature analysis, academic writing in Khmer</li>
+              <li>Ratios, proportions, algebraic thinking, statistics</li>
+              <li>Independent science projects and research</li>
+              <li>Civics, economics, and preparation for secondary school</li>
+              <li>Fluent English communication and academic writing</li>
+              <li>Portfolio development and transition preparation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Subjects Section -->
+    <section class="section subjects-section" id="subjects" aria-labelledby="subjects-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="subjectsBadge">Curriculum</span>
+          <h2 class="section-title" id="subjects-title" data-i18n="subjectsTitle">Subjects We Teach</h2>
+        </header>
+
+        <div class="subjects-grid">
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                <path d="M8 7h12M8 11h12M8 15h8" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjKhmer">Khmer Language</h3>
+            <p data-i18n="subjKhmerDesc">Reading, writing, grammar, literature, and oral communication in Cambodia's
+              national language.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjMath">Mathematics</h3>
+            <p data-i18n="subjMathDesc">Number sense, operations, geometry, measurement, data handling, and
+              problem-solving skills.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjScience">Science</h3>
+            <p data-i18n="subjScienceDesc">Hands-on exploration of life, physical, and earth sciences through
+              experiments and observation.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjSocial">Social Studies</h3>
+            <p data-i18n="subjSocialDesc">Cambodian history, geography, civics, culture, and understanding our world.
+            </p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjEnglish">English</h3>
+            <p data-i18n="subjEnglishDesc">Phonics, vocabulary, reading comprehension, writing, and confident spoken
+              communication.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjComputer">Computer</h3>
+            <p data-i18n="subjComputerDesc">Digital literacy, typing, safe internet use, coding basics, and creative
+              software tools.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H7" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjSports">Sports &amp; PE</h3>
+            <p data-i18n="subjSportsDesc">Physical fitness, team sports, coordination, health education, and active
+              play.</p>
+          </article>
+
+          <article class="card subject-card card-3d reveal-item">
+            <div class="subject-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3 data-i18n="subjArts">Arts &amp; Music</h3>
+            <p data-i18n="subjArtsDesc">Drawing, painting, crafts, singing, rhythm, and creative self-expression.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Why Our School Section -->
+    <section class="section why-section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="whyBadge">Why Choose Us</span>
+          <h2 class="section-title" id="why-title" data-i18n="whyTitle">Why Our School</h2>
+        </header>
+
+        <div class="why-grid">
+          <article class="card why-card card-3d reveal-item">
+            <div class="why-number">01</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3 data-i18n="whySafetyTitle">Safe &amp; Secure Campus</h3>
+            <p data-i18n="whySafetyText">Controlled access, CCTV monitoring, trained security staff, and
+              child-protection policies ensure peace of mind for every family.</p>
+          </article>
+
+          <article class="card why-card card-3d reveal-item">
+            <div class="why-number">02</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 data-i18n="whyTeachersTitle">Caring, Qualified Teachers</h3>
+            <p data-i18n="whyTeachersText">Our teachers hold recognized qualifications, receive ongoing training, and
+              genuinely care about each child's growth and wellbeing.</p>
+          </article>
+
+          <article class="card why-card card-3d reveal-item">
+            <div class="why-number">03</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3 data-i18n="whyLearningTitle">Small-Step Learning</h3>
+            <p data-i18n="whyLearningText">We break concepts into manageable steps, check understanding frequently, and
+              adapt pace so no child falls behind or feels rushed.</p>
+          </article>
+
+          <article class="card why-card card-3d reveal-item">
+            <div class="why-number">04</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3 data-i18n="whyOnlineTitle">Online Attendance for Parents</h3>
+            <p data-i18n="whyOnlineText">Through the Sala Smart app, parents can check daily attendance, homework,
+              announcements, and communicate with teachers anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. School Day / Timetable Section -->
+    <section class="section day-section" id="school-day" aria-labelledby="day-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="dayBadge">Sample Timetable</span>
+          <h2 class="section-title" id="day-title" data-i18n="dayTitle">A Typical School Day</h2>
+          <p class="section-subtitle" data-i18n="daySubtitle">Below is a sample Grade 3 timetable. Actual schedules vary
+            by grade and term.</p>
+        </header>
+
+        <div class="timetable-wrapper card-3d reveal-item">
+          <table class="timetable" role="table" aria-label="Sample school timetable for Grade 3">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="dayTime">Time</th>
+                <th scope="col" data-i18n="dayMon">Monday</th>
+                <th scope="col" data-i18n="dayTue">Tuesday</th>
+                <th scope="col" data-i18n="dayWed">Wednesday</th>
+                <th scope="col" data-i18n="dayThu">Thursday</th>
+                <th scope="col" data-i18n="dayFri">Friday</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="time1">07:00–07:15</td>
+                <td data-i18n="act1" colspan="5">Morning Assembly / Flag Raising</td>
+              </tr>
+              <tr>
+                <td data-i18n="time2">07:15–08:00</td>
+                <td data-i18n="act2a">Khmer</td>
+                <td data-i18n="act2b">Mathematics</td>
+                <td data-i18n="act2c">Khmer</td>
+                <td data-i18n="act2d">Mathematics</td>
+                <td data-i18n="act2e">Science</td>
+              </tr>
+              <tr>
+                <td data-i18n="time3">08:00–08:45</td>
+                <td data-i18n="act3a">Mathematics</td>
+                <td data-i18n="act3b">Khmer</td>
+                <td data-i18n="act3c">Mathematics</td>
+                <td data-i18n="act3d">Khmer</td>
+                <td data-i18n="act3e">Social Studies</td>
+              </tr>
+              <tr>
+                <td data-i18n="time4">08:45–09:00</td>
+                <td data-i18n="act4" colspan="5">Recess / Snack</td>
+              </tr>
+              <tr>
+                <td data-i18n="time5">09:00–09:45</td>
+                <td data-i18n="act5a">English</td>
+                <td data-i18n="act5b">Science</td>
+                <td data-i18n="act5c">English</td>
+                <td data-i18n="act5d">Computer</td>
+                <td data-i18n="act5e">Arts / Music</td>
+              </tr>
+              <tr>
+                <td data-i18n="time6">09:45–10:30</td>
+                <td data-i18n="act6a">Science</td>
+                <td data-i18n="act6b">English</td>
+                <td data-i18n="act6c">Social Studies</td>
+                <td data-i18n="act6d">English</td>
+                <td data-i18n="act6e">Sports / PE</td>
+              </tr>
+              <tr>
+                <td data-i18n="time7">10:30–11:00</td>
+                <td data-i18n="act7" colspan="5">Lunch Break</td>
+              </tr>
+              <tr>
+                <td data-i18n="time8">11:00–11:45</td>
+                <td data-i18n="act8a">Social Studies</td>
+                <td data-i18n="act8b">Computer</td>
+                <td data-i18n="act8c">Arts / Music</td>
+                <td data-i18n="act8d">Sports / PE</td>
+                <td data-i18n="act8e">Library / Reading</td>
+              </tr>
+              <tr>
+                <td data-i18n="time9">11:45–12:00</td>
+                <td data-i18n="act9" colspan="5">Closing Circle / Pack Up</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="timetable-note reveal-item" data-i18n="dayNote">School hours: 8 hours. This is a sample schedule for
+          illustration only.</p>
+      </div>
+    </section>
+
+    <!-- 8. Gallery Section -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="galleryBadge">Gallery</span>
+          <h2 class="section-title" id="gallery-title" data-i18n="galleryTitle">School Life</h2>
+          <p class="section-subtitle" data-i18n="gallerySubtitle">Click any image to view it larger.</p>
+        </header>
+
+        <div class="gallery-grid" role="list" aria-label="School photo gallery">
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 1" type="button">
+            <img class="gallery-image" src="assets/classroom-learning.png" alt="Students raising their hands in a classroom">
+            <span class="gallery-caption" data-i18n="gallery1">Classroom Learning</span>
+          </button>
+
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 2" type="button">
+            <img class="gallery-image" src="assets/science-experiment.png" alt="Students enjoying a science experiment">
+            <span class="gallery-caption" data-i18n="gallery2">Science Experiment</span>
+          </button>
+
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 3" type="button">
+            <img class="gallery-image" src="assets/sport-days.png" alt="Children running during sports day">
+            <span class="gallery-caption" data-i18n="gallery3">Sports Day</span>
+          </button>
+
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 4" type="button">
+            <img class="gallery-image" src="assets/art-craft.png" alt="Student painting a leaf in an art and craft class">
+            <span class="gallery-caption" data-i18n="gallery4">Art &amp; Craft</span>
+          </button>
+
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 5" type="button">
+            <img class="gallery-image" src="assets/computer-lap.png" alt="Children learning together in the computer lab">
+            <span class="gallery-caption" data-i18n="gallery5">Computer Lab</span>
+          </button>
+
+          <button class="gallery-item card-3d reveal-item" role="listitem"
+            aria-label="View gallery image 6" type="button">
+            <img class="gallery-image" src="assets/school-event.png" alt="Children celebrating at a school event">
+            <span class="gallery-caption" data-i18n="gallery6">School Event</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Modal Lightbox -->
+      <div class="gallery-modal hidden" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content card-3d">
+          <button class="modal-close" id="modalClose" aria-label="Close gallery" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <div class="modal-body">
+            <img class="modal-image" id="modalImage" src="" alt="">
+            <h3 id="modalTitle" class="modal-caption"></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Admission Section -->
+    <section class="section admission-section" id="admission" aria-labelledby="admission-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="admissionBadge">Admission</span>
+          <h2 class="section-title" id="admission-title" data-i18n="admissionTitle">Admission Process</h2>
+        </header>
+
+        <div class="admission-grid">
+          <div class="admission-steps card-3d reveal-item">
+            <h3 data-i18n="admissionStepsTitle">Four Steps to Enroll</h3>
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div class="step-text">
+                  <h4 data-i18n="step1Title">Visit Our School</h4>
+                  <p data-i18n="step1Text">Schedule a tour to see our classrooms, meet teachers, and experience the
+                    learning environment.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div class="step-text">
+                  <h4 data-i18n="step2Title">Fill in the Form</h4>
+                  <p data-i18n="step2Text">Complete the application form with your child's details and your contact
+                    information.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div class="step-text">
+                  <h4 data-i18n="step3Title">Submit Documents</h4>
+                  <p data-i18n="step3Text">Bring the required documents (see checklist) to the school office for
+                    verification.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">4</span>
+                <div class="step-text">
+                  <h4 data-i18n="step4Title">Confirm &amp; Pay</h4>
+                  <p data-i18n="step4Text">Pay the enrollment fee to secure your child's place for the upcoming term.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="admission-checklist card-3d reveal-item">
+            <h3 data-i18n="admissionDocsTitle">Document Checklist</h3>
+            <ul class="checklist-items" data-i18n="admissionDocsList">
+              <li>Child's birth certificate (original + copy)</li>
+              <li>Family book / residence book (copy)</li>
+              <li>Parent/guardian ID card (copy)</li>
+              <li>Vaccination record (copy)</li>
+              <li>Previous school report/transfer letter (if applicable)</li>
+              <li>Two passport-size photos of child</li>
+              <li>Completed application form</li>
+              <li>Enrollment fee payment receipt</li>
+            </ul>
+            <p class="checklist-note" data-i18n="admissionNote">Requirements may vary. Contact us for the latest
+              information.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. News & Events Section -->
+    <section class="section news-section" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="newsBadge">News &amp; Events</span>
+          <h2 class="section-title" id="news-title" data-i18n="newsTitle">Latest Updates</h2>
+          <p class="section-subtitle" data-i18n="newsSubtitle">Sample items shown below. Replace with real news and
+            events.</p>
+        </header>
+
+        <div class="news-grid">
+          <article class="card news-card card-3d reveal-item">
+            <time class="news-date" datetime="2025-09-01" data-i18n="news1Date">1 September 2025</time>
+            <h3 data-i18n="news1Title">New School Year Begins</h3>
+            <p data-i18n="news1Text">Welcome back students and families! The 2025–2026 academic year starts this week
+              with orientation activities.</p>
+            <span class="news-tag" data-i18n="newsTagEvent">Event</span>
+          </article>
+
+          <article class="card news-card card-3d reveal-item">
+            <time class="news-date" datetime="2025-09-15" data-i18n="news2Date">15 September 2025</time>
+            <h3 data-i18n="news2Title">Parent-Teacher Meetings</h3>
+            <p data-i18n="news2Text">Schedule your 15-minute meeting with your child's teacher to discuss learning goals
+              for the term.</p>
+            <span class="news-tag" data-i18n="newsTagMeeting">Meeting</span>
+          </article>
+
+          <article class="card news-card card-3d reveal-item">
+            <time class="news-date" datetime="2025-10-05" data-i18n="news3Date">5 October 2025</time>
+            <h3 data-i18n="news3Title">Sports Day Announcement</h3>
+            <p data-i18n="news3Text">Our annual Sports Day will be held on 25 October. Families are invited to cheer on
+              the students!</p>
+            <span class="news-tag" data-i18n="newsTagEvent">Event</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ Section -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="faqBadge">FAQ</span>
+          <h2 class="section-title" id="faq-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq1Q">What are the school hours?</summary>
+            <div class="faq-answer" data-i18n="faq1A">School hours are 4 hours. Gates open 15 minutes before start time.
+              Please contact us for the exact schedule.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq2Q">What is the student-teacher ratio?</summary>
+            <div class="faq-answer" data-i18n="faq2A">We maintain small class sizes with a maximum of 240 students per
+              teacher to ensure personalized attention.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq3Q">Is there a school bus service?</summary>
+            <div class="faq-answer" data-i18n="faq3A">Yes, we offer bus routes covering Phnom Penh. Contact the office for
+              route details, fees, and availability.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq4Q">What languages are taught?</summary>
+            <div class="faq-answer" data-i18n="faq4A">Khmer is the primary language of instruction. English is taught
+              daily from Grade 1. Additional language options may be available.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq5Q">How do I apply for admission?</summary>
+            <div class="faq-answer" data-i18n="faq5A">Visit the Admission section above for the four-step process and
+              document checklist. You can also contact us to schedule a school tour.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq6Q">Is there a uniform?</summary>
+            <div class="faq-answer" data-i18n="faq6A">Yes, students wear a school uniform. Details and purchase
+              information are provided upon enrollment.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq7Q">How can parents stay informed?</summary>
+            <div class="faq-answer" data-i18n="faq7A">Through the Sala Smart app (attendance, homework, announcements),
+              regular parent-teacher meetings, and our Facebook/Telegram channels.</div>
+          </details>
+
+          <details class="faq-item card-3d reveal-item">
+            <summary class="faq-question" data-i18n="faq8Q">What extracurricular activities are offered?</summary>
+            <div class="faq-answer" data-i18n="faq8A">We offer clubs such as [examples: football, dance, robotics, art,
+              music]. Options vary each term based on student interest.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-badge" data-i18n="contactBadge">Contact Us</span>
+          <h2 class="section-title" id="contact-title" data-i18n="contactTitle">Get in Touch</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info card-3d reveal-item">
+            <h3 data-i18n="contactInfoTitle">Contact Details</h3>
+            <address class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="bx bx-map-pin"></i>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contactAddress">Address</span>
+                  <p data-i18n="contactAddressVal">BP 511, Phum Tropeang Chhuk (Borey Sorla) Sangtak, Street 371, Phnom Penh</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="bx bx-phone"></i>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contactPhone">Phone</span>
+                  <a href="tel:[Phone]" data-i18n="contactPhoneVal">0963254211</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contactEmail">Email</span>
+                  <a href="mailto:[Email]" data-i18n="contactEmailVal">sala.smart@education.edu</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="bx bxl-facebook"></i>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contactFacebook">Facebook</span>
+                  <a href="[Link]" target="_blank" rel="noopener noreferrer" data-i18n="contactFacebookVal">Sala Smart</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label" data-i18n="contactTelegram">Telegram</span>
+                  <a href="[Link]" target="_blank" rel="noopener noreferrer" data-i18n="contactTelegramVal">@sala-smart</a>
+                </div>
+              </div>
+            </address>
+
+            <h3 data-i18n="contactHoursTitle">School Hours</h3>
+            <p data-i18n="contactHoursVal">4 hours</p>
+          </div>
+
+          <div class="contact-form-wrapper card-3d reveal-item">
+            <h3 data-i18n="contactFormTitle">Send Us a Message</h3>
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="parentName" data-i18n="formParentName">Your Name <span class="required"
+                    aria-hidden="true">*</span></label>
+                <input type="text" id="parentName" name="parentName" required autocomplete="name"
+                  placeholder="Enter your name">
+                <span class="form-error" id="parentNameError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="parentPhone" data-i18n="formParentPhone">Phone Number <span class="required"
+                    aria-hidden="true">*</span></label>
+                <input type="tel" id="parentPhone" name="parentPhone" required autocomplete="tel"
+                  placeholder="Enter your phone number">
+                <span class="form-error" id="parentPhoneError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="childGrade" data-i18n="formChildGrade">Child's Grade <span class="required"
+                    aria-hidden="true">*</span></label>
+                <select id="childGrade" name="childGrade" required>
+                  <option value="" data-i18n="formGradeSelect">Select grade</option>
+                  <option value="1" data-i18n="formGrade1">Grade 1</option>
+                  <option value="2" data-i18n="formGrade2">Grade 2</option>
+                  <option value="3" data-i18n="formGrade3">Grade 3</option>
+                  <option value="4" data-i18n="formGrade4">Grade 4</option>
+                  <option value="5" data-i18n="formGrade5">Grade 5</option>
+                  <option value="6" data-i18n="formGrade6">Grade 6</option>
+                </select>
+                <span class="form-error" id="childGradeError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" data-i18n="formMessage">Message <span class="required"
+                    aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" required rows="5"
+                  placeholder="Tell us how we can help"></textarea>
+                <span class="form-error" id="messageError" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" data-i18n="formSubmit">Send Message</button>
+              <p class="form-note" data-i18n="formNote">This form opens your email app. Please press send in your email
+                app to complete the message.</p>
+            </form>
+          </div>
+        </div>
+
+        <div class="map-embed card-3d reveal-item">
+          <iframe
+            title="School location on Google Maps"
+            src="https://www.google.com/maps?q=11.5508551%2C104.8830826&z=17&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          <a class="map-link"
+            href="https://maps.app.goo.gl/f3cioyRKADW6wwqz8"
+            target="_blank" rel="noopener noreferrer"
+            data-i18n="mapText">Open our location in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 13. Footer Section -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid reveal-item">
+        <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="[School name] - Home" style="text-decoration:none;">
+            <img class="logo-icon" src="assets/logo-school.png" alt="" width="44" height="44">
+            <span class="logo-text" data-i18n="schoolName">Sala Smart</span>
+          </a>
+          <p class="footer-slogan" data-i18n="footerSlogan">Sala Smart – Learn Smart, Live Smart, Lead the Future!</p>
+          <div class="footer-social">
+            <a href="[Link]" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+              <i class="bx bxl-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="[Link]" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Quick links">
+          <h4 data-i18n="footerQuickLinks">Quick Links</h4>
+          <ul>
+            <li><a href="#about" data-i18n="navAbout">About Us</a></li>
+            <li><a href="#grades" data-i18n="navGrades">Grades 1–6</a></li>
+            <li><a href="#subjects" data-i18n="navSubjects">Subjects</a></li>
+            <li><a href="#why" data-i18n="navWhy">Why Choose Us</a></li>
+            <li><a href="#admission" data-i18n="navAdmission">Admission</a></li>
+            <li><a href="#news" data-i18n="navNews">News &amp; Events</a></li>
+            <li><a href="#faq" data-i18n="navFAQ">FAQ</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h4 data-i18n="footerContact">Contact Us</h4>
+          <address>
+            <p data-i18n="contactAddressVal">BP 511, Phum Tropeang Chhuk (Borey Sorla) Sangtak, Street 371, Phnom Penh</p>
+            <p><a href="tel:[Phone]" data-i18n="contactPhoneVal">0963254211</a></p>
+            <p><a href="mailto:[Email]" data-i18n="contactEmailVal">sala.smart@education.edu</a></p>
+            <p data-i18n="contactHoursVal">4 hours</p>
+          </address>
+        </div>
+
+        <div class="footer-portal">
+          <h4 data-i18n="footerPortal">Parent Portal</h4>
+          <p data-i18n="footerPortalText">Access attendance, homework, and announcements.</p>
+          <a href="https://salasmart.duckdns.org/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+            data-i18n="footerPortalBtn">Open Sala Smart</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright" id="copyright"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top hidden" id="backToTop" aria-label="Back to top" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

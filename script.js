@@ -1,13 +1,13 @@
 const schoolData = {
-  name: "[School name]",
-  slogan: "[Slogan]",
-  address: "[Address]",
-  phone: "[Phone]",
-  email: "[Email]",
-  facebook: "[Link]",
-  telegram: "[Link]",
-  hours: "[Hours]",
-  founded: "[Year]"
+  name: "Sala Smart",
+  slogan: "Sala Smart – Learn Smart, Live Smart, Lead the Future!",
+  address: "BP 511, Phum Tropeang Chhuk (Borey Sorla) Sangtak, Street 371, Phnom Penh",
+  phone: "096354211",
+  email: "sala.smart@education.edu",
+  facebook: "Sala Smart",
+  telegram: "@sala-smart",
+  hours: "4 hours",
+  founded: "2027"
 };
 
 const translations = {

@@ -7,7 +7,7 @@ const schoolData = {
   facebook: "Sala Smart",
   telegram: "@sala-smart",
   hours: "4 hours",
-  founded: "2027"
+  founded: 2027
 };
 
 const translations = {

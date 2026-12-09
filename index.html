@@ -96,13 +96,42 @@
           </div>
         </div>
         <div class="hero-illustration-wrapper reveal-item">
-          <div class="illustration-card 3d-card hero-slideshow" id="hero-slideshow">
-            <img class="school-illustration hero-school-photo hero-slide is-active"
-              src="assets/hero-school.png"
-              alt="Primary school students standing in front of their school">
-            <img class="school-illustration hero-school-photo hero-slide"
-              src="assets/hero-school.png"
-              alt="Primary school students walking into their school">
+          <div class="illustration-card 3d-card hero-slideshow" id="hero-slideshow" role="region"
+            aria-roledescription="carousel" aria-label="Sala Smart school photos" aria-live="off">
+            <div class="hero-slides">
+              <div class="hero-slide is-active" id="hero-slide-1" role="group" aria-roledescription="slide"
+                aria-label="Slide 1 of 4" aria-hidden="false">
+                <img class="hero-school-photo" src="banner/hero-school.png"
+                  alt="Sala Smart students standing in front of their school">
+              </div>
+              <div class="hero-slide" id="hero-slide-2" role="group" aria-roledescription="slide"
+                aria-label="Slide 2 of 4" aria-hidden="true">
+                <img class="hero-school-photo" src="banner/classes.png"
+                  alt="Students learning together in class">
+              </div>
+              <div class="hero-slide" id="hero-slide-3" role="group" aria-roledescription="slide"
+                aria-label="Slide 3 of 4" aria-hidden="true">
+                <img class="hero-school-photo" src="banner/computer.webp"
+                  alt="Students learning with computers">
+              </div>
+              <div class="hero-slide" id="hero-slide-4" role="group" aria-roledescription="slide"
+                aria-label="Slide 4 of 4" aria-hidden="true">
+                <img class="hero-school-photo" src="banner/sport.png"
+                  alt="Students taking part in school sports">
+              </div>
+            </div>
+            <div class="hero-slider-controls" role="group" aria-label="Slideshow controls">
+              <div class="hero-slider-dots" role="group" aria-label="Choose a slide">
+                <button class="hero-slider-dot" type="button" aria-label="Show slide 1" aria-controls="hero-slide-1"
+                  aria-current="true"></button>
+                <button class="hero-slider-dot" type="button" aria-label="Show slide 2" aria-controls="hero-slide-2"
+                  aria-current="false"></button>
+                <button class="hero-slider-dot" type="button" aria-label="Show slide 3" aria-controls="hero-slide-3"
+                  aria-current="false"></button>
+                <button class="hero-slider-dot" type="button" aria-label="Show slide 4" aria-controls="hero-slide-4"
+                  aria-current="false"></button>
+              </div>
+            </div>
           </div>
         </div>
       </div>

@@ -416,14 +416,163 @@ modalClose.addEventListener('click', () => {
 const heroSlideshow = document.getElementById('hero-slideshow');
 if (heroSlideshow) {
   const heroSlides = Array.from(heroSlideshow.querySelectorAll('.hero-slide'));
+  const heroDots = Array.from(heroSlideshow.querySelectorAll('.hero-slider-dot'));
+
   if (heroSlides.length > 1) {
     let heroSlideIndex = heroSlides.findIndex((s) => s.classList.contains('is-active'));
     if (heroSlideIndex < 0) heroSlideIndex = 0;
-    setInterval(() => {
-      heroSlides[heroSlideIndex].classList.remove('is-active');
-      heroSlideIndex = (heroSlideIndex + 1) % heroSlides.length;
-      heroSlides[heroSlideIndex].classList.add('is-active');
-    }, 6000);
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let transitionSlide = null;
+    let outgoingSlide = null;
+    let transitionFallback = null;
+    let autoplayTimer = null;
+    let touchStart = null;
+
+    const updateHeroDots = () => {
+      heroDots.forEach((dot, index) => {
+        dot.setAttribute('aria-current', String(index === heroSlideIndex));
+      });
+    };
+
+    const finishHeroTransition = () => {
+      if (!transitionSlide) return;
+
+      if (transitionFallback !== null) {
+        window.clearTimeout(transitionFallback);
+        transitionFallback = null;
+      }
+
+      if (outgoingSlide) {
+        outgoingSlide.classList.remove('is-exiting-left', 'is-exiting-right');
+      }
+      transitionSlide.classList.remove('is-entering-left', 'is-entering-right');
+      transitionSlide.classList.add('is-active');
+      transitionSlide = null;
+      outgoingSlide = null;
+    };
+
+    const showHeroSlide = (targetIndex, direction) => {
+      if (transitionSlide) return;
+
+      const nextIndex = (targetIndex + heroSlides.length) % heroSlides.length;
+      if (nextIndex === heroSlideIndex) return;
+
+      const currentSlide = heroSlides[heroSlideIndex];
+      const nextSlide = heroSlides[nextIndex];
+      const enteringClass = direction === 'next' ? 'is-entering-left' : 'is-entering-right';
+      const exitingClass = direction === 'next' ? 'is-exiting-right' : 'is-exiting-left';
+
+      outgoingSlide = currentSlide;
+      transitionSlide = nextSlide;
+      currentSlide.classList.remove('is-active');
+      currentSlide.classList.add(exitingClass);
+      currentSlide.setAttribute('aria-hidden', 'true');
+      nextSlide.classList.add(enteringClass);
+      nextSlide.setAttribute('aria-hidden', 'false');
+      heroSlideIndex = nextIndex;
+      updateHeroDots();
+
+      if (prefersReducedMotion) {
+        finishHeroTransition();
+        return;
+      }
+
+      window.requestAnimationFrame(() => {
+        window.requestAnimationFrame(() => {
+          if (transitionSlide !== nextSlide) return;
+          nextSlide.classList.remove(enteringClass);
+          nextSlide.classList.add('is-active');
+        });
+      });
+
+      transitionFallback = window.setTimeout(finishHeroTransition, 1100);
+    };
+
+    heroSlideshow.addEventListener('transitionend', (event) => {
+      if (event.target === transitionSlide && event.propertyName === 'transform') {
+        finishHeroTransition();
+      }
+    });
+
+    heroDots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        const forwardDistance = (index - heroSlideIndex + heroSlides.length) % heroSlides.length;
+        const backwardDistance = (heroSlideIndex - index + heroSlides.length) % heroSlides.length;
+        showHeroSlide(index, forwardDistance <= backwardDistance ? 'next' : 'prev');
+      });
+    });
+
+    heroSlideshow.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        showHeroSlide(heroSlideIndex - 1, 'prev');
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        showHeroSlide(heroSlideIndex + 1, 'next');
+      }
+    });
+
+    heroSlideshow.addEventListener('touchstart', (event) => {
+      if (event.touches.length === 1) {
+        touchStart = {
+          x: event.touches[0].clientX,
+          y: event.touches[0].clientY
+        };
+      }
+    }, { passive: true });
+
+    heroSlideshow.addEventListener('touchend', (event) => {
+      if (!touchStart || event.changedTouches.length === 0) {
+        touchStart = null;
+        return;
+      }
+
+      const deltaX = event.changedTouches[0].clientX - touchStart.x;
+      const deltaY = event.changedTouches[0].clientY - touchStart.y;
+      if (Math.abs(deltaX) > 48 && Math.abs(deltaX) > Math.abs(deltaY)) {
+        showHeroSlide(heroSlideIndex + (deltaX < 0 ? 1 : -1), deltaX < 0 ? 'next' : 'prev');
+      }
+      touchStart = null;
+    }, { passive: true });
+
+    heroSlideshow.addEventListener('touchcancel', () => {
+      touchStart = null;
+    }, { passive: true });
+
+    const stopHeroAutoplay = () => {
+      if (autoplayTimer !== null) {
+        window.clearInterval(autoplayTimer);
+        autoplayTimer = null;
+      }
+    };
+
+    const startHeroAutoplay = () => {
+      if (
+        prefersReducedMotion ||
+        autoplayTimer !== null ||
+        document.hidden ||
+        heroSlideshow.contains(document.activeElement)
+      ) {
+        return;
+      }
+
+      autoplayTimer = window.setInterval(() => {
+        showHeroSlide(heroSlideIndex + 1, 'next');
+      }, 5000);
+    };
+
+    heroSlideshow.addEventListener('focusin', stopHeroAutoplay);
+    heroSlideshow.addEventListener('focusout', (event) => {
+      if (!heroSlideshow.contains(event.relatedTarget)) {
+        window.setTimeout(startHeroAutoplay, 0);
+      }
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopHeroAutoplay();
+      else startHeroAutoplay();
+    });
+
+    startHeroAutoplay();
   }
 }
 
